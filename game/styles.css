@@ -1,0 +1,27 @@
+/* Aurora Canyon fills the window edge to edge; the canvas is the game. */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  background: #04101f; /* polar-night blue behind the first frame */
+  font-family: system-ui, sans-serif;
+}
+
+#sky {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  cursor: crosshair;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
